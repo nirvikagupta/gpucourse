@@ -1,0 +1,10 @@
+Prerequisites:
+- NVIDIA CUDA Toolkit installed, with nvcc available on PATH
+- g++ with C++17 support
+- GNU make
+
+Build:
+    make build
+
+Generate sample data and run:
+    ./run.sh
